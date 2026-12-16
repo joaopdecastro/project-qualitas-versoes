@@ -1,12 +1,12 @@
 {
-  "versao": "1.1.1",
+  "versao": "1.1.2",
   "data": "16/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.1.1.exe",
-  "sha256": "947930cc7600cc33531fc199d72321cc3f1aa615271400c068e94f1126e444ea",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.1.2.exe",
+  "sha256": "ff4366392f5dd536ba659fad15a423c115afc9c54f13b4e2be5a97e14ea6d13f",
   "notas": [
-    "Anotações agora ficam no Odoo, como suas tarefas pessoais (To-do): aparecem em qualquer computador e no app do Odoo no celular",
-    "Pacotes de atividades e ajustes de jornada também ficam no Odoo e acompanham o seu login",
-    "Na primeira abertura, o que estava só neste computador é levado para o Odoo automaticamente",
-    "Tarefas pessoais (sem projeto) não aparecem mais misturadas na Semana, no Backlog nem na Faxina"
+    "Quando o Odoo limita os acessos (erro 429) ou está ocupado, o PROJECT espera e tenta de novo sozinho, em vez de desistir",
+    "Os pedidos ao Odoo agora saem num ritmo mais calmo, para não esbarrar nesse limite",
+    "Anotações: se o Odoo estiver ocupado, o painel avisa e grava assim que ele responder; o que ficou só no computador é levado para o Odoo",
+    "Anotações criadas em outro computador ou no celular nunca são arquivadas por engano"
   ]
 }
