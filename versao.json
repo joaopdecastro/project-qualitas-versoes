@@ -1,10 +1,12 @@
 {
-  "versao": "1.1.0",
+  "versao": "1.1.1",
   "data": "16/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.1.0.exe",
-  "sha256": "55bf30823eb05a77ff29a6639edc86a627511153417753ef4f77f061b3570ea2",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.1.1.exe",
+  "sha256": "947930cc7600cc33531fc199d72321cc3f1aa615271400c068e94f1126e444ea",
   "notas": [
-    "Atualização automática: o PROJECT avisa quando há versão nova e instala com um clique",
-    "Configurações mostra a versão instalada e tem o botão Verificar versão"
+    "Anotações agora ficam no Odoo, como suas tarefas pessoais (To-do): aparecem em qualquer computador e no app do Odoo no celular",
+    "Pacotes de atividades e ajustes de jornada também ficam no Odoo e acompanham o seu login",
+    "Na primeira abertura, o que estava só neste computador é levado para o Odoo automaticamente",
+    "Tarefas pessoais (sem projeto) não aparecem mais misturadas na Semana, no Backlog nem na Faxina"
   ]
 }
