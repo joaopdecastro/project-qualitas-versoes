@@ -1,10 +1,10 @@
 {
-  "versao": "1.2.1",
+  "versao": "1.2.2",
   "data": "16/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.2.1.exe",
-  "sha256": "832c4cba7470ee3aebbda0bb6bbc725a49dccc5f3e525566e78c9ab8b9d6b455",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.2.2.exe",
+  "sha256": "08fbfa7896b3259bfdb5417ef7a8c570fabf067ab43c8cfd11c61000e3b7e7c7",
   "notas": [
-    "Montar scrum: sem equipes. Todos os funcionários aparecem juntos, como uma equipe só, já marcados",
-    "O botão \"Todos\" volta a mostrar todo mundo depois de você tirar alguém da grade"
+    "Montar scrum: lista suspensa acima da busca do backlog para escolher um dos projetos que você gerencia",
+    "Com \"Ver todos os projetos do escritório\" marcado, a lista passa a ter todos os projetos"
   ]
 }
