@@ -1,10 +1,10 @@
 {
-  "versao": "1.2.2",
+  "versao": "1.3.0",
   "data": "16/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.2.2.exe",
-  "sha256": "08fbfa7896b3259bfdb5417ef7a8c570fabf067ab43c8cfd11c61000e3b7e7c7",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.3.0.exe",
+  "sha256": "29257fdbc3c6dd1ba8b08eb4d87111a9b883d9c6fe6243e87a3c3f8ee938c311",
   "notas": [
-    "Montar scrum: lista suspensa acima da busca do backlog para escolher um dos projetos que você gerencia",
-    "Com \"Ver todos os projetos do escritório\" marcado, a lista passa a ter todos os projetos"
+    "Nova janela: abre a tela atual numa janela separada, para usar o PROJECT em dois monitores (botão no menu ou Ctrl+Shift+N)",
+    "As janelas abertas se atualizam sozinhas quando uma delas grava algo no Odoo"
   ]
 }
