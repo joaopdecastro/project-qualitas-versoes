@@ -1,0 +1,10 @@
+{
+  "versao": "1.1.0",
+  "data": "16/12/2026",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.1.0.exe",
+  "sha256": "55bf30823eb05a77ff29a6639edc86a627511153417753ef4f77f061b3570ea2",
+  "notas": [
+    "Atualização automática: o PROJECT avisa quando há versão nova e instala com um clique",
+    "Configurações mostra a versão instalada e tem o botão Procurar atualização"
+  ]
+}
