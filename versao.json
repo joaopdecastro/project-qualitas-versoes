@@ -1,10 +1,11 @@
 {
-  "versao": "1.3.0",
+  "versao": "1.3.1",
   "data": "16/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.3.0.exe",
-  "sha256": "29257fdbc3c6dd1ba8b08eb4d87111a9b883d9c6fe6243e87a3c3f8ee938c311",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.3.1.exe",
+  "sha256": "19017bec8e6f6dea36a5d98a3b3e65bb3ecab093da7fedadf6beb007a8358f28",
   "notas": [
-    "Nova janela: abre a tela atual numa janela separada, para usar o PROJECT em dois monitores (botão no menu ou Ctrl+Shift+N)",
-    "As janelas abertas se atualizam sozinhas quando uma delas grava algo no Odoo"
+    "Montar scrum: colaboradores escolhidos em cor clara (verde-água), os não escolhidos ficam esmaecidos",
+    "Montar scrum: botão Aplicar ao lado dos colaboradores; o quadro só muda quando você clica nele",
+    "\"Todos\" marca ou desmarca todo mundo de uma vez"
   ]
 }
