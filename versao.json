@@ -1,11 +1,11 @@
 {
-  "versao": "1.11.5",
+  "versao": "1.11.6",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.5.exe",
-  "sha256": "865c41797e44ada72b083319938b932f47ae45b7cf2de9479860fdfba37d47a7",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.6.exe",
+  "sha256": "2565da006dc8a0596476137577691e2d661dfc26377b653147ea2fd3bd036ee3",
   "notas": [
-    "Versão 1.11.5",
-    "Manual atualizado: voltar atividades para o backlog no Planejar, clique na atividade para editar, folgas listradas e com nome nas duas semanas, nova janela \"Feriados, folgas e dias sem expediente\", e uma seção \"Novidades\" no topo.",
-    "O manual não cita mais o \"Próximo livre\" e o \"Encaixar automaticamente\" no Planejar (saíram na 1.10.0)."
+    "Versão 1.11.6",
+    "Início: botão \"Atualizar\" no alto da tela (busca de novo os dados do Odoo).",
+    "Manual atualizado."
   ]
 }
