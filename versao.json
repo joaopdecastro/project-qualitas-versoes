@@ -1,10 +1,11 @@
 {
-  "versao": "1.11.4",
+  "versao": "1.11.5",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.4.exe",
-  "sha256": "75991beaa360dd1f1611d463ccbf4cf1ec97083be18cd357be272440c0ab40c9",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.5.exe",
+  "sha256": "865c41797e44ada72b083319938b932f47ae45b7cf2de9479860fdfba37d47a7",
   "notas": [
-    "Versão 1.11.4",
-    "Manual de utilização dentro do PROJECT: item \"Manual\" no menu (acima de Configurações), com índice lateral."
+    "Versão 1.11.5",
+    "Manual atualizado: voltar atividades para o backlog no Planejar, clique na atividade para editar, folgas listradas e com nome nas duas semanas, nova janela \"Feriados, folgas e dias sem expediente\", e uma seção \"Novidades\" no topo.",
+    "O manual não cita mais o \"Próximo livre\" e o \"Encaixar automaticamente\" no Planejar (saíram na 1.10.0)."
   ]
 }
