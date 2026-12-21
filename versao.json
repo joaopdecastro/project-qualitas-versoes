@@ -1,10 +1,10 @@
 {
-  "versao": "1.9.2",
+  "versao": "1.9.3",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.2.exe",
-  "sha256": "7690e4ba1eefca6049b4ca087f3d4016f8516c1c14a1cf1dc52265167e42abfe",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.3.exe",
+  "sha256": "066ad7a41f4c7dd179140925d9ad8372be43fc5109678306f9c1394c36e127da",
   "notas": [
-    "Versão 1.9.2",
-    "O nome do projeto (ao passar o mouse na etiqueta) agora aparece colado ao mouse em qualquer zoom do PROJECT."
+    "Versão 1.9.3",
+    "Planejar: clicar numa atividade das semanas abre a tarefa para editar (a tesoura continua abrindo o Dividir; arrastar continua movendo)."
   ]
 }
