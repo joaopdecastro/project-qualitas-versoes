@@ -1,12 +1,10 @@
 {
-  "versao": "1.11.3",
+  "versao": "1.11.4",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.3.exe",
-  "sha256": "16853a0455e4a523826d235b5407e7c5dd23b3a937141807982480c62f6840bc",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.4.exe",
+  "sha256": "75991beaa360dd1f1611d463ccbf4cf1ec97083be18cd357be272440c0ab40c9",
   "notas": [
-    "Versão 1.11.3",
-    "Minha semana: a próxima semana agora mostra a folga/feriado dentro do dia, com o nome (ex.: \"Folga · Recesso\"), e o cabeçalho diz \"folga\" ou \"feriado\".",
-    "Dias sem expediente aparecem com listras, como no Calendário (mais fortes no dia inteiro, mais leves em parte do dia), no Minha semana e no Planejar.",
-    "Planejar: dia de folga/feriado não aparece mais como \"8h livres\" nem com a borda de dia cheio; parte do dia mostra a etiqueta com as horas."
+    "Versão 1.11.4",
+    "Manual de utilização dentro do PROJECT: item \"Manual\" no menu (acima de Configurações), com índice lateral."
   ]
 }
