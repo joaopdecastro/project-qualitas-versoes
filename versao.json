@@ -1,14 +1,11 @@
 {
-  "versao": "1.8.0",
+  "versao": "1.8.1",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.8.0.exe",
-  "sha256": "65b9dae794802a4121a27a010cf03cfa6f2e911c6be2e919d69e045658b4091b",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.8.1.exe",
+  "sha256": "0fe6af38aa6db2ddab9ae4db910b5bbc601ceae2f1cb57a446b6c2d0e3d7319f",
   "notas": [
-    "Versão 1.8.0",
-    "Pacotes de marcos: em Pacotes, nova aba \"Marcos\". Cada pacote guarda só nome, etapa e palavras-chave (sem datas).",
-    "\"Copiar de um projeto…\" monta o pacote a partir dos marcos de um projeto que já está bem montado.",
-    "Use o pacote em Pacotes › Marcos (escolha um projeto que você gerencia) ou direto na janela de marcos, no botão \"Usar pacote\".",
-    "Os marcos do pacote entram em rascunho, destacados, e marcos com o mesmo nome são pulados. Preencha a data do cliente e salve.",
-    "Tela inicial ocupando a altura inteira da janela; as listas rolam por dentro dos painéis."
+    "Versão 1.8.1",
+    "Minha semana: a próxima semana ganhou mais espaço (um terço da área das semanas), com os dias esticando até embaixo.",
+    "Ao ocultar a próxima semana, a semana atual ocupa todo o espaço."
   ]
 }
