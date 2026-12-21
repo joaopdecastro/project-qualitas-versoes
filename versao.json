@@ -1,11 +1,10 @@
 {
-  "versao": "1.8.1",
+  "versao": "1.8.2",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.8.1.exe",
-  "sha256": "0fe6af38aa6db2ddab9ae4db910b5bbc601ceae2f1cb57a446b6c2d0e3d7319f",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.8.2.exe",
+  "sha256": "41866cf392484763afd11f434d026fb0992e1074e0d6cf72ed8f328cf941a9d1",
   "notas": [
-    "Versão 1.8.1",
-    "Minha semana: a próxima semana ganhou mais espaço (um terço da área das semanas), com os dias esticando até embaixo.",
-    "Ao ocultar a próxima semana, a semana atual ocupa todo o espaço."
+    "Versão 1.8.2",
+    "Ao passar o mouse na etiqueta com o número do projeto (cartões, listas, Planejar, Montar scrum e Início), aparece o nome do projeto."
   ]
 }
