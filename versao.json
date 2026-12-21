@@ -1,10 +1,14 @@
 {
-  "versao": "1.4.2",
+  "versao": "1.5.0",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.4.2.exe",
-  "sha256": "a3dab07f5496ebca1fa581465c0868a1b9e1ab64644ce5a662ba5cad2dce55cd",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.5.0.exe",
+  "sha256": "5a04688ec1c603b41635bf3314a5d1ca61050564f54f0e8c562a1852c27ffd5f",
   "notas": [
-    "Planejar: a tela ocupa a altura da janela, com a coluna da esquerda inteira e rolagem por dentro",
-    "Planejar: a semana seguinte aparece logo abaixo da atual; dá para arrastar tarefas direto para ela"
+    "Menu mais enxuto: Minha semana, Planejar e Calendário em \"Meu trabalho\"; Jornada e Pacotes foram para Configurações",
+    "Minha semana: hoje em destaque, faixa \"Para planejar\", etiqueta do marco em cada tarefa, painel de atrasadas e pendências que recolhe, e a gaveta \"Puxar do backlog\"",
+    "Planejar com duas abas: ① Fechar a semana (resumo da semana, o que ficou para trás, limpar tarefas antigas e Minhas semanas) e ② Planejar (criação rápida, backlog, marcos chegando e as duas semanas)",
+    "Novo \"Fechar o dia\": lança as horas do dia e conclui as tarefas de uma vez (aparece às 17h ou se um dia ficou aberto)",
+    "Prazos (marcos) em destaque: os cartões de Projetos mostram o próximo marco ou \"Definir prazos\", e a janela do projeto tem um bloco próprio para os prazos",
+    "Projetos abre em \"Só os meus\""
   ]
 }
