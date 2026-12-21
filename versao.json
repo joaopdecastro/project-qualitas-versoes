@@ -1,12 +1,10 @@
 {
-  "versao": "1.9.5",
+  "versao": "1.9.6",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.5.exe",
-  "sha256": "bf75220d736a391c029f82932cd265df654fd9b307d7f26e5db1afbd2f4605cc",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.6.exe",
+  "sha256": "096f1713193c09695793fb22e94ff204e944435a7a9658261ddb3d984591dfad",
   "notas": [
-    "Versão 1.9.5",
-    "Janela Editar: o botão \"Empurrar para o backlog\" passou a se chamar \"Backlog\" (a dica ao passar o mouse explica).",
-    "Botões do rodapé das janelas não quebram mais em duas linhas.",
-    "Selecionar texto arrastando o mouse para fora da janela não a fecha mais (1.9.4)."
+    "Versão 1.9.6",
+    "Janela Editar: os botões do rodapé (Excluir, Backlog, Dividir, Cancelar e Salvar) têm a mesma largura e ocupam a linha toda."
   ]
 }
