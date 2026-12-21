@@ -1,13 +1,10 @@
 {
-  "versao": "1.9.0",
+  "versao": "1.9.1",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.0.exe",
-  "sha256": "e1e42549fe40373c18ec1f1fab384c5d45d850593b1b1b7217c3a6836e9ce1be",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.1.exe",
+  "sha256": "f6a670c05c1f479d7cf94a0f186d3977950514015e45d3a650b7dd6c449f1fae",
   "notas": [
-    "Versão 1.9.0",
-    "Dividir tarefa: divide uma tarefa já criada em 2 ou mais partes. A original vira a parte 1 (mantém horas lançadas e histórico); as outras são criadas com o mesmo projeto, estágio, responsáveis e marco.",
-    "Horas iguais ou escolhidas por parte; datas nos dias seguintes livres (pulando fins de semana, feriados e dias cheios) ou escolhidas.",
-    "Onde: tesoura no cartão do Minha semana, \"✂ Dividir\" e tesoura nos itens do Planejar, \"Dividir…\" na janela Editar e no menu ⋯ / clique direito do Calendário.",
-    "O Desfazer volta tudo."
+    "Versão 1.9.1",
+    "Planejar: os botões dos cartões (Hoje, Próximo livre, Editar e Dividir) cabem numa linha só; Dividir virou o ícone da tesoura."
   ]
 }
