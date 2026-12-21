@@ -1,13 +1,9 @@
 {
-  "versao": "1.4.0",
+  "versao": "1.4.1",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.4.0.exe",
-  "sha256": "9a3f597de40f049e796d6c221259fc0cf51e655748397fe6861459cf58482d2f",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.4.1.exe",
+  "sha256": "6f90fcf884a58250e823303fdbe81d13ede57aa339de1e0e6d6dd239ff5fa31f",
   "notas": [
-    "Marcos do projeto: prazos do cliente (Pré-forma, Revisões, Executivo…) com prazo interno opcional, gravados nos Marcos do Odoo; só o gerente edita",
-    "Cronograma com os marcos como losangos na linha do tempo, prazo interno pontilhado e a lista \"Próximos marcos · 14 dias\"",
-    "A situação de cada projeto (atrasado, passou do interno, no prazo) agora vem do próximo marco; o Prazo Interno e o Prazo Oficial do projeto deixaram de ser usados",
-    "Tarefas ligadas aos marcos: a Nova atividade já sugere o marco pela etapa (revisões vão para a revisão pendente mais próxima) e a janela de marcos vincula automaticamente as tarefas antigas, com revisão antes de gravar",
-    "Corrigido o erro ao cadastrar feriado ou dia sem expediente (campo time_type)"
+    "Planejar: \"Ficou da semana anterior\" e \"Backlog\" agora ficam numa coluna só, com duas orelhas"
   ]
 }
