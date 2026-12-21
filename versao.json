@@ -1,13 +1,11 @@
 {
-  "versao": "1.11.1",
+  "versao": "1.11.2",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.1.exe",
-  "sha256": "e3d373c82cb0939d83c3f01629e0a1c17806b2c469ea165395e0a390cb4da7c3",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.2.exe",
+  "sha256": "ff4b109dabb17ba32874bb6ddf1e568f03445569f43402084d1f982c67bf3a96",
   "notas": [
-    "Versão 1.11.1",
-    "Suas folgas individuais (\"Para quem: Só eu\") agora aparecem no Minha semana, no Calendário e no Planejar como dia sem expediente seu, com o nome (ex.: \"Folga · Recesso\"). Folga de parte do dia reduz as horas daquele dia.",
-    "Também contam para o dia livre, o dividir, o encaixe e o fechar o dia.",
-    "No Montar scrum, a folga de cada pessoa continua só na linha dela (não vira feriado de todos).",
-    "Os dias sem expediente mostram o nome cadastrado em vez de só \"Feriado\"."
+    "Versão 1.11.2",
+    "Planejar (modo escuro): os botões \"Desfazer última\" e \"Descartar\" da barra de rascunho ficaram legíveis.",
+    "Planejar: voltar atividades das semanas para o backlog (em rascunho), arrastando para a coluna/orelha Backlog ou pelo botão que aparece ao passar o mouse na atividade."
   ]
 }
