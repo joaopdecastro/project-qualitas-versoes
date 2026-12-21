@@ -1,10 +1,12 @@
 {
-  "versao": "1.9.4",
+  "versao": "1.9.5",
   "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.4.exe",
-  "sha256": "fe5096536f00a4f21038dba518f39e199bc87622597d618557e877b91a414ddc",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.9.5.exe",
+  "sha256": "bf75220d736a391c029f82932cd265df654fd9b307d7f26e5db1afbd2f4605cc",
   "notas": [
-    "Versão 1.9.4",
-    "Janelas (Editar, Nova atividade, Marcos e outras): selecionar texto arrastando o mouse para fora da janela não a fecha mais. Clicar no fundo e Esc continuam fechando."
+    "Versão 1.9.5",
+    "Janela Editar: o botão \"Empurrar para o backlog\" passou a se chamar \"Backlog\" (a dica ao passar o mouse explica).",
+    "Botões do rodapé das janelas não quebram mais em duas linhas.",
+    "Selecionar texto arrastando o mouse para fora da janela não a fecha mais (1.9.4)."
   ]
 }
