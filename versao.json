@@ -1,19 +1,11 @@
 {
-  "versao": "1.16.0",
+  "versao": "1.17.0",
   "data": "22/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.16.0.exe",
-  "sha256": "4805599fc01cae63c2f1380ca3ca39e4f62daa589c7a3921617680735da3cdbc",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.17.0.exe",
+  "sha256": "b03c036a17d32a16128d9c05e6dd4f885e3a0841b6c2b3de59135995ac8256b0",
   "notas": [
-    "Versão 1.16.0",
-    "Concluir com pendências: também pergunta as horas, na mesma janela da nota do que ficou pendente. O Desfazer apaga as horas lançadas.",
-    "Calendário: no modo noturno, os títulos das tarefas vencidas voltaram a ser legíveis. Os dos dias de outro mês ganharam contraste.",
-    "Calendário: saiu o filtro Todos/Atrasados/Passou do interno/No prazo, que não tinha mais efeito nessa tela.",
-    "Equipe: o quadro da semana também tem cor conforme a carga, além dos dias.",
-    "Montar scrum: Projetos e Atividades agora são duas orelhas, cada uma com a altura toda da coluna. As atividades aparecem só para o projeto escolhido. São uma lista única do que falta planejar, sem as abas \"Sem data\", \"Sem pessoa\" e \"Atrasadas\".",
-    "Montar scrum: a lista inclui os projetos em revisão pós-executivo (fase Revisão). O filtro de gerente ganhou Meus projetos e Todos, no lugar da caixa \"Ver todos os projetos do escritório\".",
-    "Montar scrum: os filtros da coluna de projetos não recarregam mais o quadro da equipe.",
-    "Montar scrum: corrigidas as contagens e listas de atividades, que paravam nas primeiras 500 do escritório, e o contorno tracejado que ficava preso depois de arrastar.",
-    "Montar scrum: ao soltar no quadro uma atividade sem horas previstas, o PROJECT pergunta quantas horas ela terá. As horas ficam no rascunho e vão para o Odoo ao aplicar.",
+    "Versão 1.17.0",
+    "Concluir: nova opção \"Não terminei: continuar em outro dia\". O PROJECT conclui a tarefa e já cria a continuação com as horas que faltam, no próximo dia livre ou no dia escolhido.",
     "Manual atualizado."
   ]
 }
