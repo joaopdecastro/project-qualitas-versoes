@@ -1,12 +1,12 @@
 {
-  "versao": "1.13.0",
+  "versao": "1.14.0",
   "data": "22/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.13.0.exe",
-  "sha256": "bd217129638d72d8a6acb9640f418f926ad2e64eaa60cf6376df5a5cf41292db",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.14.0.exe",
+  "sha256": "eaddfd3a91b4b373b11e2d0d6ff31e7496dac8c7420dd6fa3adff4e4b5f61d66",
   "notas": [
-    "Versão 1.13.0",
-    "Tela de abertura: ao abrir, o PROJECT mostra logo o andamento (conexão, tarefas, números) e só aparece quando está tudo carregado.",
-    "Se o Odoo não responder ao abrir, a tela avisa e tenta de novo sozinha.",
+    "Versão 1.14.0",
+    "Marcos: a direção, a gerência de projetos e a coordenação de projetos (pelo cargo no Odoo) editam os prazos de todos os projetos e marcam folga para qualquer pessoa. O gerente responsável continua editando os do projeto dele; os demais só consultam.",
+    "Prazo alterado por quem não é o gerente responsável fica registrado em nota no projeto, no Odoo.",
     "Manual atualizado."
   ]
 }
