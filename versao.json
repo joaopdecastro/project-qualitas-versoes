@@ -1,11 +1,20 @@
 {
-  "versao": "1.11.6",
-  "data": "21/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.11.6.exe",
-  "sha256": "2565da006dc8a0596476137577691e2d661dfc26377b653147ea2fd3bd036ee3",
+  "versao": "1.12.0",
+  "data": "22/12/2026",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.12.0.exe",
+  "sha256": "36858986ab2c88b45d7bae58cdf558379eb409f7888bea0d668cee8c55f18a26",
   "notas": [
-    "Versão 1.11.6",
-    "Início: botão \"Atualizar\" no alto da tela (busca de novo os dados do Odoo).",
+    "Versão 1.12.0",
+    "Calendário: com \"Mostrar concluídas\", aparecem também as tarefas concluídas de projetos internos (ex.: ESCRITÓRIO) e de projetos já entregues. Antes só entravam projetos que estão numa fase da carteira.",
+    "Início: conta como atrasada toda tarefa aberta com data antes de hoje (antes, as de dias desta semana que já passaram ficavam de fora).",
+    "Fechar o dia: o lembrete abre 5 minutos antes do fim do expediente (pela sua jornada; em meio expediente, pelo fim daquele dia), em qualquer tela. Antes só aparecia no Minha semana e era conferido a cada 5 minutos.",
+    "Modo noturno, zoom e cartões compactos ficam iguais em todas as janelas abertas.",
+    "Início: \"Meus números\" por mês, trimestre, semestre, ano ou período personalizado. Cada cartão diz o período. Novo cartão Escorregaram, com a lista das tarefas.",
+    "Minha precisão de previsão: tela com histórico, tendência, meta, tipos de atividade em que você mais erra e o desvio de cada tarefa.",
+    "Fechar o dia: se faltarem horas para completar a jornada, escolha entre lançar em uma tarefa, deixar pendente (aparece no Início) ou marcar que não trabalhou.",
+    "Resumo semanal: os cartões dizem a semana e abrem os detalhes ao clicar.",
+    "Produtividade da equipe: relatório por pessoa, só para gerentes de projeto. Os demais veem só os próprios números.",
+    "Tarefa que escorregou aparece uma vez só, e uma mudança desfeita não conta mais.",
     "Manual atualizado."
   ]
 }
