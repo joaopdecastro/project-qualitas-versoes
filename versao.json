@@ -1,11 +1,12 @@
 {
-  "versao": "1.12.1",
+  "versao": "1.13.0",
   "data": "22/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.12.1.exe",
-  "sha256": "cb05f0bad4418ec495adebbe8793c3d18068dca9a31fbbcbd87bcd8a29ebf5fd",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/project-qualitas-versoes/main/PROJECT-Instalador-1.13.0.exe",
+  "sha256": "bd217129638d72d8a6acb9640f418f926ad2e64eaa60cf6376df5a5cf41292db",
   "notas": [
-    "Versão 1.12.1",
-    "A tela Produtividade saiu do menu; volta em outra atualização.",
+    "Versão 1.13.0",
+    "Tela de abertura: ao abrir, o PROJECT mostra logo o andamento (conexão, tarefas, números) e só aparece quando está tudo carregado.",
+    "Se o Odoo não responder ao abrir, a tela avisa e tenta de novo sozinha.",
     "Manual atualizado."
   ]
 }
